@@ -1,5 +1,5 @@
 // Package look is what the board, the checkers, the dice and the cube look like. The wooden ones are pictures made by
-// tools/looks.py; the plain and the high contrast ones are drawn here.
+// tools/looks.py; the plain and the colour ones are drawn here.
 package look
 
 import (
@@ -52,7 +52,7 @@ type Art struct {
 	bare     bool // a picture is missing
 }
 
-// New reads the pictures of the wooden look. Where one cannot be read the error names it and the high contrast
+// New reads the pictures of the wooden look. Where one cannot be read the error names it and the colour
 // look, which needs none, stands in for the wooden one.
 func New(f *canvas.Fonts) (*Art, error) { return from(f, art) }
 
@@ -75,7 +75,7 @@ func from(f *canvas.Fonts, files fs.FS) (*Art, error) {
 // can is the look asked for, else the one that needs no picture.
 func (a *Art) can(look application.Look) application.Look {
 	if look == application.Wood && a.bare {
-		return application.HighContrast
+		return application.Colour
 	}
 	return look
 }
@@ -117,17 +117,17 @@ func (a *Art) Checker(c canvas.Canvas, r image.Rectangle, look application.Look,
 		case look == application.Wood:
 			c.Picture(a.pictures[checkerFiles[of]], c.Img.Rect)
 		case pale:
-			edge := plainEdge
-			if look == application.HighContrast {
-				edge = broadEdge
+			face := theme.White
+			if look == application.Colour {
+				face = theme.Yellow
 			}
 			disc(outside, theme.Black)
-			disc(outside-edge, theme.White)
+			disc(outside-broadEdge, face)
 			disc(dot, theme.Black)
 		default:
-			ink := theme.Black
-			if look == application.Plain {
-				ink = own.Pine
+			ink := own.Pine
+			if look == application.Colour {
+				ink = theme.Blue
 			}
 			disc(outside, theme.Black)
 			disc(outside-plainEdge/2, ink)
@@ -149,8 +149,14 @@ func (a *Art) rim(c canvas.Canvas, r image.Rectangle, look application.Look, pal
 		}
 		const line, in = 9, 12
 		ground, mark := theme.Black, theme.White
+		if look == application.Colour {
+			ground = theme.Blue
+		}
 		if pale {
-			ground, mark = mark, ground
+			ground, mark = theme.White, theme.Black
+			if look == application.Colour {
+				ground = theme.Yellow
+			}
 		}
 		k := float64(r.Dx()) / rimW
 		c.Panel(c.Img.Rect, 4*k, max(1, 2*k), ground, theme.Black)

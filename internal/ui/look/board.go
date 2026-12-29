@@ -316,7 +316,7 @@ func (a *Art) empty(look application.Look, size image.Point) *image.RGBA {
 func (a *Art) drawn(look application.Look) *image.RGBA {
 	const line, frame, inset = 4, 5, 3
 	c := canvas.New(a.fonts, Width, Height)
-	ground, field, colours, outline := theme.White, theme.White, pair{theme.White, theme.White}, 4.0
+	ground, field, colours, outline := theme.White, theme.White, pair{theme.Cyan, theme.White}, 4.0
 	if look == application.Plain {
 		ground, field, colours, outline = own.Cream, own.Ivory, pair{own.Green, own.Sand}, 2
 	}
@@ -332,24 +332,7 @@ func (a *Art) drawn(look application.Look) *image.RGBA {
 		}
 		of := [][2]float64{{x + inset, base}, {x + point - inset, base}, {x + point/2, tip}}
 		c.Polygon(of, colours[n%2])
-		if look == application.HighContrast && n%2 == 0 {
-			striped(c, of)
-		}
 		c.Polyline(append(of, of[0], of[1]), outline, func(int) color.Color { return theme.Black })
 	}
 	return c.Img
-}
-
-// striped fills a triangle with slanting lines.
-func striped(c canvas.Canvas, of [][2]float64) {
-	const apart, broad = 18.0, 5.0
-	from, base, tip, middle := of[0][0], of[0][1], of[2][1], of[2][0]
-	box := image.Rect(int(from), int(min(base, tip)), int(of[1][0])+1, int(max(base, tip))+1)
-	c.Paint(box, func(x, y float64) (color.RGBA, bool) {
-		if math.Abs(x-middle) > (middle-from)*(y-tip)/(base-tip) {
-			return own.None, false
-		}
-		off := math.Mod(x-y+Height, apart)
-		return theme.Black, min(off, apart-off)/math.Sqrt2 < broad/2
-	})
 }

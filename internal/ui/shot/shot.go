@@ -172,7 +172,7 @@ func Kept() *sample.Kit {
 
 // All are the pages in the order they were drawn in.
 func All() []Sample {
-	const plain, contrast = int(application.Plain), int(application.HighContrast)
+	const plain, contrast = int(application.Plain), int(application.Colour)
 	at := func(k *sample.Kit, of ...tap.Tap) *application.Desk { return does(k, of...).Desk }
 	set := func(of ...tap.Tap) *application.Desk {
 		return at(sample.New(), append(taps{tap.On(gamedesk.GoNew, 0)}, of...)...)

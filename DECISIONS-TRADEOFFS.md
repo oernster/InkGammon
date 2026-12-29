@@ -87,7 +87,7 @@ so such a player is called by the colour of their checkers there.
 ## Looks
 
 **A board that looks like an object, beside two that are plain.** Wood pleases the eye. The panel shows deep shades less
-clearly than pure ones, so there is a look of flat colours and one with none.
+clearly than pure ones, so there is a look of flat quiet colours and one of pure ones.
 
 **One side has a ring, the other a dot.** Nobody has to tell dark wood from pale. The marks take away a little of the plain beauty of a
 checker.

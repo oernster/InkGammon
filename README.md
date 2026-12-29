@@ -51,7 +51,7 @@ likes a quiet game with no sound, no advert and no clock they did not ask for.
 - **Players** with names written by hand or typed, their results against people and against each level, a local rating.
 - **Saved games** all kept, found by player, opponent, length and kind, played through turn by turn. An unfinished match can be deleted; a
   finished one stays.
-- **Three looks:** wood, a plain one in cream and green, one of high contrast. One side has a ring and the other a dot, so nobody
+- **Three looks:** wood, a plain one in cream and green, one with blue and yellow checkers. One side has a ring and the other a dot, so nobody
   needs the colours. The dice can show figures in place of spots.
 - **Notes by hand** on a game that is over.
 - **How to play** in eight short pages.

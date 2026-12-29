@@ -123,7 +123,7 @@ type LookView struct {
 var looks = [Looks]struct{ name, what string }{
 	{"Wood", "Mahogany and maple, checkers of dark and pale wood"},
 	{"Plain", "Cream and green, checkers of black and white"},
-	{"High contrast", "Black, white and stripes alone"},
+	{"Colour", "Cyan and white, checkers of blue and yellow"},
 }
 
 // Looks is the page of looks: the three, what the dice have on them and the board they are shown with.

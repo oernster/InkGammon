@@ -162,7 +162,7 @@ kept, its name ending in `.unread`; the front page says so.
 | The computer's matches | change no rating | rated | its strength has not been measured against people |
 | A rating | worked out from the matches each time | a figure kept with the player | the two could come to disagree |
 | The wooden look | pictures made by a script | drawn as the app runs | wood takes the tablet too long to work out |
-| A look whose picture is missing | high contrast stands in | the app stops | a match can go on without wood |
+| A look whose picture is missing | Colour stands in | the app stops | a match can go on without wood |
 
 See [TESTING.md](TESTING.md) for the gate and what each suite proves;
 [DEVELOPMENT.md](DEVELOPMENT.md) says how to build it.

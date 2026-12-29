@@ -547,7 +547,7 @@ Acceptance: the last board equals the one saved at the end.
 ### 3.10 Phase 1: looks
 
 **FR-090 Three looks** (Must, phase 1)
-InkGammon shall offer a wooden board with wooden checkers, a plain one in cream and green and one of high contrast in black, white and patterns.
+InkGammon shall offer a wooden board with wooden checkers, a plain one in cream and green and one called Colour: points of cyan and white, checkers of blue and yellow.
 Acceptance: golden images of a match in each look and layout.
 
 **FR-091 Told apart** (Must, phase 1)
@@ -559,7 +559,7 @@ InkGammon shall let board and checkers be chosen apart on a board shown with che
 Acceptance: a test over every pair names those with the words.
 
 **FR-093 A picture that is missing** (Should, phase 1; the failure path of FR-090)
-If a look cannot be read, then InkGammon shall draw the look of high contrast (it needs no picture) and log why.
+If a look cannot be read, then InkGammon shall draw the look Colour (it needs no picture) and log why.
 Acceptance: with the file damaged, the match goes on.
 
 **FR-094 Dice in digits** (Could, phase 1)
@@ -953,7 +953,7 @@ At 4 to 4 the cube is there by the rules but dead for both, so InkGammon shows n
 |---|---|---|---|---|
 | Q-6 | Where is the `.mat` form described well enough to write it? | The lead | Before phase 2 is drawn | Read a named description first; else own copies and IDs alone |
 | Q-7 | Which variant comes first, by which printed rules? | The product's owner | After 1.2.0 | None before the whole of 1.2.0 stands |
-| Q-9 | Do the wooden and the cream and green looks read on the panel? | The product's owner, on the tablet | The first build shown | High contrast stays whatever the answer |
+| Q-9 | Do the wooden and the cream and green looks read on the panel? | The product's owner, on the tablet | The first build shown | Colour stays whatever the answer |
 
 Settled:
 

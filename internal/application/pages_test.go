@@ -228,14 +228,14 @@ func TestEveryLessonIsPlayed(t *testing.T) {
 func TestLooksAndDice(t *testing.T) {
 	t.Parallel()
 	k := sample.New()
-	does(k, tap(gamedesk.GoLooks, 0), tap(gamedesk.SetLook, int(HighContrast)))
+	does(k, tap(gamedesk.GoLooks, 0), tap(gamedesk.SetLook, int(Colour)))
 	if _, dice := k.Looks(); on(dice) != "Spots" || k.Figures() {
 		t.Error("a new install has digits on its dice")
 	}
 	k.Do(SetFigures, 1)
 	k.Restart()
 	of, dice := k.Looks()
-	if len(of) != int(Looks) || k.Look() != HighContrast || !k.Figures() || on(dice) != "Figures" || k.Page() != gamedesk.Looks {
+	if len(of) != int(Looks) || k.Look() != Colour || !k.Figures() || on(dice) != "Figures" || k.Page() != gamedesk.Looks {
 		t.Errorf("%+v, %+v, look %d", of, dice, k.Look())
 	}
 	b := Sample()

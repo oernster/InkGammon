@@ -20,7 +20,7 @@ the numbers on them are drawn by the app.
 | `pale-rim.png` | `b94e00f24c7dfc5096e1581b6f5b5963c29b273c06f9f18686e2b7639ef5d81f` |
 | `pale.png` | `207c089ddc4119804654af0057d3e76aeed824187ead4658bac0dedc78af4244` |
 
-The other two looks, plain and high contrast, are drawn by the app as it runs, as are its signs.
+The other two looks, Plain and Colour, are drawn by the app as it runs, as are its signs.
 
 ## The icon
 
