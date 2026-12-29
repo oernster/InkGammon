@@ -1,0 +1,8 @@
+{
+  "id": "inkgammon",
+  "name": "InkGammon",
+  "description": "A backgammon companion: two people or the computer, matches with the cube, kept games and local ratings.",
+  "application": "inkgammon",
+  "qtfb": true,
+  "supportsRotation": true
+}
